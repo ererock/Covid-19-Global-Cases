@@ -47,7 +47,8 @@ Several data preparation steps were applied to ensure accuracy and consistency f
 - How are cases geographically distributed worldwide?
 
 ---
+![covid-19 case dashboard](https://github.com/user-attachments/assets/99999b1a-49b7-485f-aeeb-aec4631efc13)
 
 
 
-<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/ee55782f-1244-4935-8642-344e0aa7e827" />
+
