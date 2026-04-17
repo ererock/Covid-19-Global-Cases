@@ -46,8 +46,8 @@ Several data preparation steps were applied to ensure accuracy and consistency f
 - How do COVID-19 cases trend across different months?  
 - How are cases geographically distributed worldwide?
 
----
-![covid-19 case dashboard](https://github.com/user-attachments/assets/99999b1a-49b7-485f-aeeb-aec4631efc13)
+- <img width="1273" height="665" alt="Covid19" src="https://github.com/user-attachments/assets/15fb1cdb-c332-44b5-a379-e82ef71989d4" />
+
 
 
 
